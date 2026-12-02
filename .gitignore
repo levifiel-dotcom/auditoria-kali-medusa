@@ -1,0 +1,8 @@
+# Evite publicar arquivos locais ou dados sensíveis
+.DS_Store
+Thumbs.db
+*.log
+.env
+*.pcap
+evidencias/
+# Adicione capturas sanitizadas manualmente em images/
